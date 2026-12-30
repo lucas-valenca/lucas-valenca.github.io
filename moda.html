@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Véspera, vestidos para antes, durante e depois</title><meta name="description" content="Amostra de landing page para loja de roupa feminina, por Lucas Valença."><meta name="theme-color" content="#e9e4ee">
+<link rel="stylesheet" href="js-fontes.css"><link rel="stylesheet" href="js-base.css">
+<style>
+:root{--f:#e9e4ee;--t:#15132b;--a:#2338c9;--l:#d9ff5c;--rd:0px}
+body{background:var(--f);color:var(--t);font:18px/1.55 Jost,system-ui,sans-serif}
+h1,h2,h3,.d{font-family:"Bodoni Moda",Didot,serif;line-height:1;letter-spacing:-.025em}
+.x{padding-left:max(5vw,20px);padding-right:max(5vw,20px)}
+.topo{position:absolute;z-index:20;left:0;right:0;top:0;height:76px;display:flex;align-items:center;padding:0 max(4vw,20px)}.topo button{position:fixed;z-index:20;right:max(4vw,20px);top:14px;background:var(--t);color:#fff;padding:0 18px}.topo .d{font-size:28px;letter-spacing:0}.topo button{min-height:44px;font-weight:500;font-size:17px}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 30px;background:var(--a);color:#fff;font-weight:500;font-size:18px;transition:background .2s,transform .2s}.bt:hover{background:var(--t)}.bt:active{transform:scale(.98)}
+.abre{height:480vh}.abre .palco{background:var(--f)}
+.pano{position:absolute;left:50%;top:50%;height:min(104svh,170vw);aspect-ratio:4/5;transform:translate(-50%,-50%)}.pano canvas{width:100%;height:100%;transition:filter .5s}
+.fr{position:absolute;left:0;right:0;opacity:0;pointer-events:none}.fr.d{font-size:clamp(54px,11.6vw,190px);line-height:.9}
+#f1{top:50%;transform:translateY(-50%);mix-blend-mode:difference;color:#fff}#f1 span{display:block}#f1 span+span{text-align:right}
+#f2{bottom:8svh}#f2 p{font:400 clamp(24px,3vw,44px)/1.15 "Bodoni Moda",serif;max-width:15ch}
+#f3{top:0;bottom:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:34vw}#f3 h1{font-size:clamp(46px,6.6vw,108px)}#f3 h1 i{display:block;padding-left:.4em}
+.fx{max-width:330px;justify-self:end;width:100%}.fx p{margin-bottom:14px}.pr{font:400 40px/1 "Bodoni Moda",serif}
+.cor{display:flex;gap:10px;margin:8px 0 20px}.cor button{width:48px;height:48px;border-radius:50%;background:var(--c);border:3px solid var(--f);box-shadow:0 0 0 1px #15132b40}.cor [aria-pressed=true]{box-shadow:0 0 0 2px var(--t)}
+.tam{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:8px 0 20px}.tam button{min-height:48px;border:1px solid var(--t);font-weight:500}.tam [aria-pressed=true]{background:var(--t);color:#fff}
+.lb{height:420vh;background:#fff}.lb .palco{background:#fff}.tr{position:absolute;left:0;top:0;height:100%;display:flex;align-items:center;gap:clamp(24px,5vw,90px);padding:0 6vw;width:max-content;will-change:transform}
+.tr h2{font-size:clamp(56px,10vw,170px);width:min(80vw,8.2em);flex:none}.tr figure{flex:none;height:var(--h);aspect-ratio:var(--r);position:relative;margin-top:var(--mt,0)}.tr figure div{overflow:hidden;height:100%}.tr img{height:100%;width:118%;max-width:none;object-fit:cover;object-position:var(--op,50% 40%);transform:translateX(calc(var(--p)*-15%))}
+.tr figcaption{display:flex;justify-content:space-between;gap:14px;padding-top:10px;font-weight:500}.tr figcaption button{border-bottom:1px solid;min-height:30px}
+.med{padding-top:clamp(90px,12vw,170px);padding-bottom:clamp(90px,12vw,170px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px 8vw;align-items:center}.med h2{font-size:clamp(44px,6.6vw,104px)}
+.reg label{display:flex;justify-content:space-between;font-weight:500;margin-top:26px}input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:48px;background:linear-gradient(var(--t),var(--t)) center/100% 1px no-repeat;margin:0}input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:var(--a);border:0}input[type=range]::-moz-range-thumb{width:30px;height:30px;border-radius:50%;background:var(--a);border:0}
+.res{display:flex;align-items:center;gap:24px;margin-top:22px}.res .d{font-size:150px;line-height:.8;min-width:1.05em;color:var(--a)}
+.casa{background:var(--a);color:#fff;padding-top:clamp(80px,10vw,150px);padding-bottom:clamp(80px,10vw,150px)}.casa h2{font-size:clamp(44px,8.6vw,140px);max-width:9.5ch}.casa ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 5vw;margin:60px 0 50px}.casa li b{font:400 34px/1.1 "Bodoni Moda",serif;display:block;margin-bottom:8px}.casa .bt{background:var(--l);color:var(--t)}
+@media(max-width:760px){#f2{bottom:2.5svh}#f2 p{font-size:22px;max-width:24ch}.pano{height:min(92svh,176vw);top:46%}#f3{display:flex;flex-direction:column;justify-content:space-between;align-items:stretch;gap:0;padding-top:76px;padding-bottom:18px}#f3 h1{font-size:11.5vw;white-space:nowrap}#f3 h1 i{display:inline;padding:0}.topo .d{color:#fff}.fx{max-width:none;background:var(--f);padding:14px 0 0}.fx .so{display:none}.cor,.tam{margin:4px 0 12px}.lin{display:flex;justify-content:space-between;align-items:center;gap:12px}.pr{font-size:32px}.fx .bt{width:100%}.fx p{margin:0}
+.med,.casa ol{grid-template-columns:minmax(0,1fr)}.tr figure{height:min(var(--h),58svh)}.res .d{font-size:110px}}
+</style></head><body>
+<header class="topo"><div class="d">Véspera</div><button id="sac">Sacola (<span id="n">0</span>)</button></header>
+<section class="cena abre" id="abre"><div class="palco"><div class="pano" id="pano"><canvas id="cv" width="640" height="800" role="img" aria-label="Tecido azul que vira vestido conforme a página rola"></canvas></div>
+<div class="fr d x" id="f1" style="opacity:1"><span>Começa</span><span>num tecido</span></div>
+<div class="fr x" id="f2"><p>Três metros de cetim, cortados para acompanhar quem veste.</p></div>
+<div class="fr x" id="f3"><h1>Termina <i>em você.</i></h1><div class="fx"><p class="so">Vestido Aurora. Cintura marcada, saia com movimento e forro que não gruda.</p><div class="lin"><div class="pr">R$ 389</div><div class="cor" id="cor" role="group" aria-label="Cor"></div></div><div class="tam" id="tam" role="group" aria-label="Tamanho"></div><button class="bt" id="add">Colocar na sacola</button></div></div>
+</div></section>
+<section class="cena lb" id="lb"><div class="palco"><div class="tr" id="tr"><h2>Para antes, durante e depois</h2>
+<figure style="--h:74svh;--r:.72;--op:60% 40%"><div><img src="moda-i-macacao.webp" alt="Mulher de macacão bege com faixa na cintura"></div><figcaption><span>Macacão Duna</span><button data-n="Macacão Duna">R$ 429</button></figcaption></figure>
+<figure style="--h:48svh;--r:1.05;--mt:16svh;--op:70% 50%"><div><img src="moda-i-blazer.webp" alt="Mulher vestindo um blazer preto em movimento"></div><figcaption><span>Blazer Meia-noite</span><button data-n="Blazer Meia-noite">R$ 519</button></figcaption></figure>
+<figure style="--h:66svh;--r:.68;--mt:-8svh"><div><img src="moda-i-lilas.webp" alt="Mulher de óculos com camisa lilás aberta e calça clara"></div><figcaption><span>Camisa Lilás</span><button data-n="Camisa Lilás">R$ 249</button></figcaption></figure>
+<figure style="--h:74svh;--r:.74"><div><img src="moda-i-lenco.webp" alt="Conjunto listrado, com reflexo de lenço e óculos num espelho redondo"></div><figcaption><span>Conjunto Areia</span><button data-n="Conjunto Areia">R$ 359</button></figcaption></figure>
+</div></div></section>
+<section class="med x"><div><h2 data-r>Seu tamanho, sem adivinhar</h2><p data-r style="margin-top:22px;max-width:34ch">Meça com uma fita e arraste. Se ficar entre dois números, a gente indica o que veste melhor.</p></div>
+<div class="reg" data-r><label for="bu">Busto <span id="vb">90 cm</span></label><input type="range" id="bu" min="78" max="118" value="90"><label for="ci">Cintura <span id="vc">72 cm</span></label><input type="range" id="ci" min="58" max="104" value="72"><div class="res" aria-live="polite"><div class="d" id="rt">M</div><p id="rx"></p></div></div></section>
+<section class="casa x"><h2 data-r>Prove no seu espelho</h2><ol><li data-r><b>Escolha até 4</b>Peças ou tamanhos diferentes, como preferir.</li><li data-r style="--i:1"><b>Fique 2 dias</b>Vista com o seu sapato, na sua luz e sem pressa.</li><li data-r style="--i:2"><b>Pague o que ficar</b>A gente busca o resto na sua casa, no Recife.</li></ol><button class="bt" id="mala">Montar minha mala</button></section>
+<footer class="cred x"><span>Página de amostra. A Véspera é uma marca fictícia. Fotos: Pexels.</span><span>Design, texto e código: <a href="./">Lucas Valença</a></span></footer>
+<script src="js-m.js"></script><script>
+const $=i=>document.getElementById(i),sq=M.seq($('cv'),'moda-s.bin',36),op=(i,v)=>{$(i).style.opacity=v;$(i).style.pointerEvents=v>.6?'auto':'none'};
+M.cena($('abre'),p=>{sq(M.fx(p,.04,.74)*.999);const mob=innerWidth<=760;$('pano').style.transform=`translate(-50%,-50%) scale(${1.5-.5*M.fx(p,0,.55)-(mob?.24:.06)*M.fx(p,.7,.85)}) translateY(${mob?-3*M.fx(p,.7,.85):0}%)`;
+op('f1',1-M.fx(p,.1,.24));$('f1').children[0].style.transform=`translateX(${-M.fx(p,.05,.24)*30}vw)`;$('f1').children[1].style.transform=`translateX(${M.fx(p,.05,.24)*30}vw)`;op('f2',M.fx(p,.3,.4)*(1-M.fx(p,.56,.66)));op('f3',M.fx(p,.74,.86))});
+M.cena($('lb'),p=>{$('tr').style.transform=`translateX(${-p*($('tr').scrollWidth-innerWidth)}px)`});
+const K=[['Azul','#2338c9','none'],['Vermelho','#cf2f45','hue-rotate(108deg) saturate(1.1) brightness(.9)'],['Verde','#117a55','hue-rotate(-82deg) saturate(.8) brightness(.95)'],['Preto','#23222b','saturate(.12) brightness(.42) contrast(1.15)']];let cor=0,tam='M';const B=[];
+$('cor').innerHTML=K.map((c,i)=>`<button style="--c:${c[1]}" aria-label="${c[0]}" aria-pressed="${!i}" data-i="${i}"></button>`).join('');
+$('tam').innerHTML=['P','M','G','GG'].map(t=>`<button aria-pressed="${t=='M'}">${t}</button>`).join('');
+const pick=(g,b)=>g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+$('cor').onclick=e=>{const b=e.target.closest('button');if(b){cor=+b.dataset.i;pick($('cor'),b);$('cv').style.filter=K[cor][2]}};
+$('tam').onclick=e=>{const b=e.target.closest('button');if(b){tam=b.textContent;pick($('tam'),b)}};
+const add=t=>{B.push(t);$('n').textContent=B.length};
+$('add').onclick=e=>{add(`Vestido Aurora, ${K[cor][0].toLowerCase()}, ${tam}`);e.target.textContent='Na sacola';setTimeout(()=>e.target.textContent='Colocar na sacola',1400)};
+document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{add(b.dataset.n);const t=b.textContent;b.textContent='Na sacola';setTimeout(()=>b.textContent=t,1400)});
+$('sac').onclick=()=>M.aviso('Sua sacola',B.length?'Oi! Quero estas peças:\n'+B.join('\n'):'Sua sacola ainda está vazia. O Vestido Aurora é um bom começo.');
+$('mala').onclick=()=>M.aviso('Sua mala','Oi! Quero montar minha mala para provar em casa'+(B.length?':\n'+B.join('\n'):'. Meu tamanho é '+$('rt').textContent+'.'));
+const T=[['P',86,68],['M',93,75],['G',101,83],['GG',112,95]];
+function med(){const b=+$('bu').value,c=+$('ci').value,f=(v,k)=>{const i=T.findIndex(t=>v<=t[k]);return i<0?4:i},x=f(b,1),y=f(c,2),m=Math.max(x,y);$('vb').textContent=b+' cm';$('vc').textContent=c+' cm';$('rt').textContent=m>3?'+':T[m][0];$('rx').textContent=m>3?'Fazemos sob medida, com prazo de 10 dias.':x===y?'Veste certinho em cima e na cintura.':x>y?'Pelo busto. A cintura fica mais solta, e o ajuste é por nossa conta.':'Pela cintura. O busto fica mais solto, e o ajuste é por nossa conta.'}
+$('bu').oninput=$('ci').oninput=med;med();
+</script></body></html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Murro Burger, precisa das duas mãos</title><meta name="description" content="Amostra de landing page para hamburgueria, por Lucas Valença."><meta name="theme-color" content="#0b4636">
+<link rel="stylesheet" href="js-fontes.css"><link rel="stylesheet" href="js-base.css">
+<style>
+:root{--g:#0b4636;--g2:#07342a;--c:#fff0d2;--r:#ff4b2b;--m:#ffb51f;--rd:0px}
+body{background:var(--g);color:var(--c);font:18px/1.5 "Familjen Grotesk",system-ui,sans-serif;padding-bottom:76px}
+h1,h2,h3,.d{font-family:"Dela Gothic One","Arial Black",sans-serif;line-height:1.04;letter-spacing:-.01em}
+.w{max-width:1180px;margin:auto;padding:0 max(5vw,20px)}
+.topo{position:absolute;z-index:5;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:18px max(4vw,20px)}.topo .d{font-size:24px}.topo span{font-size:15px;font-weight:500}
+.topo i{display:inline-block;width:9px;height:9px;border-radius:9px;background:#6fe08a;margin-right:7px}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;background:var(--r);color:#250600;font-weight:700;font-size:18px;text-decoration:none;transition:transform .15s}.bt:hover{transform:translateY(-3px)}.bt:active{transform:scale(.97)}
+/* abertura */
+.abre{height:460vh}.abre .palco{background:radial-gradient(circle at 50% 46%,#17705a 0,var(--g) 46%,var(--g2) 100%)}
+.fundo{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:clamp(66px,min(15.6vw,25svh),270px);line-height:.88;text-align:center;color:var(--c);transform:translateY(-6vh)}
+.fundo span{display:block;white-space:nowrap}
+.bg{position:absolute;left:50%;top:47%;height:min(90svh,150vw);aspect-ratio:4/5;transform:translate(-50%,-50%)}.bg canvas{width:100%;height:100%;filter:drop-shadow(0 34px 26px rgba(0,0,0,.42))}
+.cam{position:absolute;left:50%;top:var(--y);width:min(25vw,270px);opacity:0;transform:translateY(16px);transition:opacity .35s,transform .45s cubic-bezier(.2,1.5,.4,1)}.cam.on{opacity:1;transform:none}
+.cam b{font:400 clamp(17px,1.7vw,25px)/1.1 "Dela Gothic One",sans-serif;display:block}.cam span{font-size:16px;line-height:1.35;display:block;margin-top:4px;color:#ffe2ac}
+.cam::before{content:"";position:absolute;top:14px;height:3px;width:clamp(16px,5vw,80px);background:var(--m)}
+.cam.e{margin-left:calc(min(94svh,150vw)*-.8*.25 - min(25vw,270px) - clamp(24px,6vw,100px));text-align:right}.cam.e::before{left:calc(100% + 10px)}
+.cam.l{margin-left:calc(min(94svh,150vw)*.8*.25 + clamp(24px,6vw,100px))}.cam.l::before{right:calc(100% + 10px)}
+.pe{position:absolute;left:0;right:0;bottom:88px;display:flex;justify-content:center;gap:20px;align-items:center;flex-wrap:wrap;padding:0 20px;text-align:center}
+.rolar{font-weight:700;font-size:16px}.rolar::after{content:"";display:block;width:3px;height:26px;background:var(--m);margin:8px auto 0;transform-origin:top;animation:rl 1.5s infinite}@keyframes rl{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+/* faixa */
+.faixa{background:var(--m);color:#2a1500;overflow:hidden;transform:rotate(-1.6deg) scale(1.03);padding:13px 0;position:relative;z-index:3}.faixa div{display:flex;width:max-content;animation:fx 26s linear infinite}.faixa span{font:400 25px/1 "Dela Gothic One",sans-serif;padding:0 22px;white-space:nowrap}@keyframes fx{to{transform:translateX(-50%)}}
+/* monte */
+.monte{padding:clamp(80px,11vw,150px) 0;background:var(--c);color:#241204;margin-top:-22px}
+.monte .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:30px 70px;align-items:start}.monte h2{font-size:clamp(36px,5.4vw,74px)}
+.vit{position:sticky;top:5vh}.vit img{width:min(100%,440px);height:auto;margin:6px auto 0;transition:transform .35s cubic-bezier(.3,1.8,.5,1)}.vit img.pul{transform:scale(1.05) rotate(-1.5deg)}
+.op{border-top:3px solid #241204}.op button{display:grid;grid-template-columns:34px 1fr auto;gap:14px;align-items:center;width:100%;text-align:left;padding:17px 4px;border-bottom:1px solid #d9c194;min-height:72px}
+.op i{width:30px;height:30px;border:3px solid #241204;display:grid;place-items:center;transition:.15s}.op i::after{content:"";width:14px;height:14px;background:#241204;transform:scale(0);transition:transform .2s cubic-bezier(.3,1.8,.5,1)}.op [aria-pressed=true] i{background:var(--m)}.op [aria-pressed=true] i::after{transform:none}
+.op b{font-size:20px;display:block;line-height:1.2}.op small{font-size:15px;color:#6a4c25}.op em{font-style:normal;font-weight:700}
+.meta{margin:26px 0 22px}.meta p{font-weight:700}.barra{height:16px;border:3px solid #241204;margin-top:8px;padding:2px}.barra i{display:block;height:100%;background:var(--r);width:100%;transform-origin:left;transition:transform .5s cubic-bezier(.2,.9,.3,1)}
+.tot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.tot .d{font-size:clamp(38px,5vw,58px)}
+/* fogo */
+.fogo{padding:clamp(80px,11vw,150px) 0}.fogo h2{font-size:clamp(40px,8.4vw,124px);max-width:11ch}.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 40px;margin-top:54px}.passos li{border-top:5px solid var(--m);padding-top:16px}.passos b{font:400 clamp(34px,4.6vw,62px)/1 "Dela Gothic One",sans-serif;display:block;margin-bottom:10px;color:var(--m)}
+.onde{background:var(--r);color:#250600;padding:clamp(60px,8vw,110px) 0}.onde .w{display:grid;grid-template-columns:1.2fr 1fr;gap:34px 60px;align-items:end}.onde h2{font-size:clamp(36px,6vw,84px)}.onde dl{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;font-size:19px}.onde dt{font-weight:700}.onde .bt{background:#250600;color:var(--c);margin-top:24px}
+.bar{position:fixed;z-index:20;left:0;right:0;bottom:0;background:var(--g2);display:flex;justify-content:space-between;align-items:center;gap:14px;padding:10px max(4vw,16px) calc(10px + env(safe-area-inset-bottom))}.bar b{font-size:20px;display:block;line-height:1.1}.bar small{font-size:14px;color:#ffe2ac}.bar .bt{min-height:54px;flex:none}
+.cred{background:var(--g2)}
+@media(max-width:760px){.fundo{font-size:18.4vw;justify-content:flex-start;padding-top:9svh;transform:none}.bg{height:min(76svh,158vw);left:50%;top:59%}.pe{bottom:92px}
+.cam,.cam.e,.cam.l{left:auto;right:12px;margin:0;text-align:left;width:34vw}.cam b{font-size:16px}.cam span{display:none}.cam::before,.cam.e::before,.cam.l::before{left:auto;right:calc(100% + 6px);width:16px;top:8px}
+.monte .w,.onde .w{grid-template-columns:minmax(0,1fr)}.vit{position:static}.vit img{width:270px}.passos{grid-template-columns:minmax(0,1fr)}.topo span{font-size:14px}}
+</style></head><body>
+<section class="cena abre" id="abre"><div class="palco">
+<div class="topo"><div class="d">Murro</div><span><i></i>Aberto até 1h</span></div>
+<h1 class="fundo d"><span id="l1">Precisa</span><span id="l2">das duas</span><span id="l3">mãos.</span></h1>
+<div class="bg" id="bg"><canvas id="cv" width="640" height="800" role="img" aria-label="Hambúrguer que se abre em camadas conforme a página rola"></canvas></div>
+<div id="cams"></div>
+<div class="pe"><div class="rolar" id="rolar">Role e abra o lanche</div></div>
+</div></section>
+<div class="faixa" aria-hidden="true"><div><span>Carne moída no dia</span><span>✺</span><span>Pão tostado na manteiga</span><span>✺</span><span>Sem pressa e sem garfo</span><span>✺</span><span>Carne moída no dia</span><span>✺</span><span>Pão tostado na manteiga</span><span>✺</span><span>Sem pressa e sem garfo</span><span>✺</span></div></div>
+<section class="monte" id="monte"><div class="w"><div class="vit"><h2 data-r>Deixe do seu jeito</h2><img src="hamburgueria-b-000.webp" alt="Hambúrguer Murro montado" width="640" height="800" id="foto"></div>
+<div><p style="margin-bottom:22px;font-size:20px;max-width:34ch">O Murro já vem completo por R$ 34. Toque no que você quer somar.</p>
+<div class="op" id="op"></div>
+<div class="meta"><p id="mt" aria-live="polite"></p><div class="barra"><i id="mb"></i></div></div>
+<div class="tot"><div class="d" id="tt">R$ 34</div><button class="bt" data-pedir>Pedir no WhatsApp</button></div></div></div></section>
+<section class="fogo"><div class="w"><h2 data-r>Do fogo até a sua mão</h2><ol class="passos"><li data-r><b>18h</b>A carne é moída. O que não vendeu hoje não vira lanche amanhã.</li><li data-r style="--i:1"><b>3 min</b>Na chapa bem quente, sem apertar. É o que mantém a carne suculenta.</li><li data-r style="--i:2"><b>Já</b>Montou, embalou, saiu. A batata vai em saquinho separado para chegar crocante.</li></ol></div></section>
+<section class="onde"><div class="w"><h2 data-r>Bateu a fome?</h2><div data-r><dl><dt>Onde</dt><dd>Rua do Exemplo, 120, Recife</dd><dt>Quando</dt><dd>Terça a domingo, das 18h à 1h</dd><dt>Entrega</dt><dd>Grátis a partir de R$ 50</dd></dl><button class="bt" data-pedir>Fazer meu pedido</button></div></div></section>
+<footer class="cred"><span>Página de amostra. A Murro Burger é uma marca fictícia.</span><span>Design, texto e código: <a href="./">Lucas Valença</a></span></footer>
+<div class="bar"><div><small id="bs">Murro completo</small><b id="bt">R$ 34</b></div><button class="bt" data-pedir>Pedir agora</button></div>
+<script src="js-m.js"></script><script>
+const $=i=>document.getElementById(i),C=[[11,'Pão brioche','Tostado na manteiga','e',.60],[23.5,'Molho da casa','Páprica defumada e um segredo','l',.55],[30.5,'Picles e cebola roxa','Para cortar a gordura','e',.50],[40,'Cheddar em dobro','Derrete antes de sair da chapa','l',.45],[56,'Duas carnes de 90 g','Moídas no dia','e',.40],[62.5,'Tomate','Fatia grossa','l',.35],[72,'Alface','Crocante, sempre por último','e',.31]];
+$('cams').innerHTML=C.map(c=>`<div class="cam ${c[3]}" style="--y:0"><b>${c[1]}</b><span>${c[2]}</span></div>`).join('');const L=[...document.querySelectorAll('.cam')];
+const sq=M.seq($('cv'),'hamburgueria-b.bin',44);
+M.cena($('abre'),p=>{const o=M.fx(p,.06,.52);sq(o);const mob=innerWidth<=760,b=$('bg');
+ b.style.transform=`translate(calc(-50% + ${mob?-o*21:0}vw),-50%) scale(${1+.0*o}) rotate(${(1-o)*-4*(1-M.fx(p,0,.06))}deg)`;
+ const k=M.fx(p,.05,.3);$('l1').style.transform=`translateX(${-k*110}vw)`;$('l2').style.transform=`translateX(${k*110}vw)`;$('l3').style.transform=`translateX(${-k*110}vw)`;
+ const r=b.getBoundingClientRect(),t=b.parentNode.getBoundingClientRect().top;
+ L.forEach((e,i)=>{e.style.setProperty('--y',(r.top-t+r.height*C[i][0]/100)+'px');e.classList.toggle('on',p>.94-C[i][4]-.0&&p<.985||p>=.985)});
+ $('rolar').style.opacity=1-M.fx(p,.02,.09);});
+const O=[['Bacon crocante','3 fatias',6],['Carne extra','Mais 90 g',9],['Batata com alecrim','Porção individual',12],['Refri lata gelado','350 ml',7]],on=new Set,br=v=>'R$ '+v;
+$('op').innerHTML=O.map((o,i)=>`<button aria-pressed="false" data-i="${i}"><i></i><span><b>${o[0]}</b><small>${o[1]}</small></span><em>+ ${br(o[2])}</em></button>`).join('');
+function up(){const t=34+[...on].reduce((s,i)=>s+O[i][2],0);$('tt').textContent=$('bt').textContent=br(t);$('mb').style.transform=`scaleX(${Math.min(1,t/50)})`;$('mt').textContent=t>=50?'Pronto: sua entrega saiu de graça.':`Faltam ${br(50-t)} para a entrega sair de graça`;$('bs').textContent=on.size?`Murro + ${on.size} ${on.size>1?'itens':'item'}`:'Murro completo';return t}up();
+$('op').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;on.has(i)?on.delete(i):on.add(i);b.setAttribute('aria-pressed',on.has(i));up();$('foto').classList.add('pul');setTimeout(()=>$('foto').classList.remove('pul'),180)};
+document.querySelectorAll('[data-pedir]').forEach(b=>b.onclick=()=>M.aviso('Seu pedido está pronto','Oi! Quero um Murro'+(on.size?' com '+[...on].map(i=>O[i][0].toLowerCase()).join(', '):' completo')+'.\nTotal: '+br(up())));
+</script></body></html>
